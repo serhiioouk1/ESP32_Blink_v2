@@ -10,6 +10,7 @@
             "includePath": [
                 "C:/Embedded/ESP32_Blink_v2/Blink_v2/include",
                 "C:/Embedded/ESP32_Blink_v2/Blink_v2/src",
+                "C:/Embedded/ESP32_Blink_v2/Blink_v2/.pio/libdeps/4d_systems_esp32s3_gen4_r8n16/Servo/src",
                 "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                 "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
                 "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include/esp_additions/freertos",
@@ -249,6 +250,7 @@
                 "path": [
                     "C:/Embedded/ESP32_Blink_v2/Blink_v2/include",
                     "C:/Embedded/ESP32_Blink_v2/Blink_v2/src",
+                    "C:/Embedded/ESP32_Blink_v2/Blink_v2/.pio/libdeps/4d_systems_esp32s3_gen4_r8n16/Servo/src",
                     "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                     "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
                     "C:/Users/pro5e/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include/esp_additions/freertos",
