@@ -5,12 +5,12 @@
 static int last_detent = 0;
 static pcnt_unit_handle_t pcnt_unit = NULL;
 
-void init(hw040_encoder_t *encoder, uint8_t pin_clk, uint8_t pin_dt){
+void hw040_init(hw040_encoder_t *encoder, uint8_t pin_clk, uint8_t pin_dt){
     encoder->pin_clk = pin_clk;
     encoder->pin_dt = pin_dt;
 }
 
-void setup_encoder_pcnt(hw040_encoder_t *encoder) {
+void hw040_setup_encoder_pcnt(hw040_encoder_t *encoder) {
     
     pcnt_channel_handle_t pcnt_channel_0 = NULL;
     pcnt_channel_handle_t pcnt_channel_1 = NULL;
@@ -58,7 +58,7 @@ void setup_encoder_pcnt(hw040_encoder_t *encoder) {
 }
 
 
-int get_encoder_count(hw040_encoder_t *encoder) {
+int hw040_get_encoder_count(hw040_encoder_t *encoder) {
     int count;
     
     // CPU лише ЗАПИТУЄ готове число
